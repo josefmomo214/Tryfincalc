@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import Link from "next/link";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import { Logo } from "@/components/navigation/Logo";
 
 export function Footer() {
@@ -8,8 +7,6 @@ export function Footer() {
   return (
     <footer className="bg-surface-container pt-16 pb-8 border-t border-outline-variant/20 mt-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        
-        <AdPlaceholder className="mb-12" label="Advertisement" />
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-8">
           <div className="col-span-1 md:col-span-1">

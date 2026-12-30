@@ -1,7 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { Header } from "@/components/navigation/Header";
 import { Footer } from "@/components/navigation/Footer";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import SearchOverlay from "@/components/navigation/SearchOverlay";
 
 interface MainLayoutProps {
@@ -34,9 +33,6 @@ export function MainLayout({ children }: MainLayoutProps) {
         isOpen={isSearchOpen} 
         onClose={() => setIsSearchOpen(false)} 
       />
-
-      {/* High-performance sticky mobile ad */}
-      <AdPlaceholder format="mobile-sticky" className="md:hidden" />
     </div>
   );
 }

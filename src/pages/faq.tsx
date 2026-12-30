@@ -3,7 +3,6 @@ import Link from "next/link";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { SEOHandler } from "@/components/seo/SEOHandler";
 import { Accordion } from "@/components/ui/Accordion";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/schema";
 
 type FAQItemData = {
@@ -295,7 +294,7 @@ export default function FAQPage() {
         </p>
       </section>
 
-      <AdPlaceholder format="horizontal" />
+
 
       <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         {categories.map((category) => (

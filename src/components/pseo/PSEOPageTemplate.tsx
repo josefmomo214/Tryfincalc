@@ -1,7 +1,6 @@
 import React from "react";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { SEOHandler } from "@/components/seo/SEOHandler";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import { PSEOParams, getPSEOContent } from "@/lib/pseo-data";
 import { generateFAQSchema, generateBreadcrumbSchema } from "@/lib/schema";
 import { calculateAmortizedPayment, calculateAffordability, calculateLoan, formatCurrency } from "@/lib/finance";
@@ -154,9 +153,7 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
           </section>
         )}
 
-        {/* AdSense Placement 1 */}
 
-        <AdPlaceholder className="mb-20" format="horizontal" />
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           {/* Detailed Explanation */}
@@ -261,14 +258,11 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
           </div>
         </section>
 
-
-        <AdPlaceholder className="my-20" />
-
         {/* Improved CTA Section */}
         <section className="mt-32 bg-primary text-white rounded-[3rem] p-12 md:p-24 text-center relative overflow-hidden group">
           <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary to-secondary/30 opacity-50 transition-transform duration-1000 group-hover:scale-110"></div>
           <div className="relative z-10">
-            <h2 className="text-4xl md:text-6xl font-display font-black mb-8">Ready to lock in your rate?</h2>
+            <h2 className="text-4xl md:text-6xl font-display font-black mb-8">Compare this scenario with your written quote</h2>
             <p className="text-xl md:text-2xl text-primary-fixed-dim/80 mb-12 max-w-2xl mx-auto font-medium">
               Explore estimated payments and compare assumptions using the calculators. Actual lender terms and local costs can differ.
             </p>

@@ -16,8 +16,8 @@ export default function AffordabilityCalculator() {
   const [monthlyIncome, setMonthlyIncome] = useState(7500);
   const [monthlyDebts, setMonthlyDebts] = useState(0);
   const [downPayment, setDownPayment] = useState(50000);
-  const [interestRate, setInterestRate] = useState(3.75);
-  const [loanTerm, setLoanTerm] = useState(25);
+  const [interestRate, setInterestRate] = useState(6.5);
+  const [loanTerm, setLoanTerm] = useState(30);
 
 
   const affordabilitySchema = [

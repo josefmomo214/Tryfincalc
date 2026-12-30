@@ -1,11 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { SEOHandler } from "@/components/seo/SEOHandler";
 import { Card, CardHeader, CardTitle, CardContent, CardFooter, CardDescription } from "@/components/ui/Card";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { BlogThumbnail } from "@/components/blog/BlogThumbnail";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import SearchBar from "@/components/navigation/SearchBar";
 import { articles } from "@/data/articles";
 
@@ -13,9 +12,29 @@ export async function getStaticProps() {
   return { props: {} };
 }
 
+const CATEGORIES = [
+  "All",
+  "Mortgage Guides",
+  "Financial Planning",
+  "Affordability",
+  "Guide",
+  "Refinance",
+  "Home Buying",
+  "Financial Guides",
+  "Mortgages",
+  "Loan Guides",
+  "Debt Management",
+  "Home Loans"
+];
+
 export default function BlogIndex() {
-  const featuredArticle = articles[0];
-  const visibleArticles = articles.slice(1);
+  const [selectedCategory, setSelectedCategory] = useState("All");
+
+  const filteredArticles = selectedCategory === "All"
+    ? articles.slice(1)
+    : articles.filter(a => a.category === selectedCategory);
+
+  const featuredArticle = selectedCategory === "All" ? articles[0] : null;
 
   return (
     <MainLayout>
@@ -40,20 +59,32 @@ export default function BlogIndex() {
             </div>
           </div>
           <div className="md:w-1/3 flex flex-wrap gap-2 text-sm">
-            <span className="px-4 py-2 rounded-full border border-primary text-primary font-medium hover:bg-primary-fixed transition-colors">All</span>
-            <span className="px-4 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary transition-colors">Mortgages</span>
-            <span className="px-4 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary transition-colors">Personal Finance</span>
-            <span className="px-4 py-2 rounded-full border border-outline-variant/50 text-on-surface-variant hover:border-primary transition-colors">Home Buying</span>
+            {CATEGORIES.map((cat) => {
+              const isSelected = selectedCategory === cat;
+              return (
+                <button
+                  key={cat}
+                  type="button"
+                  onClick={() => setSelectedCategory(cat)}
+                  aria-pressed={isSelected}
+                  className={`px-4 py-2 rounded-full font-medium transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary ${
+                    isSelected
+                      ? "bg-primary text-white border border-primary shadow-sm"
+                      : "border border-outline-variant/50 text-on-surface-variant hover:border-primary hover:text-primary bg-surface"
+                  }`}
+                >
+                  {cat}
+                </button>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      <AdPlaceholder format="horizontal" />
-
-      {/* Featured Article */}
-      <section className="py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          {featuredArticle && (
+      {/* Featured Article (Shown only under All) */}
+      {featuredArticle && (
+        <section className="py-12 px-4 sm:px-6 lg:px-8">
+          <div className="max-w-7xl mx-auto">
             <Link href={`/blog/${featuredArticle.slug}`} className="block group">
               <div className="bg-surface-container-low rounded-3xl overflow-hidden flex flex-col lg:flex-row h-full border border-outline-variant/10 shadow-sm transition-transform duration-300 group-hover:-translate-y-1">
                 <div className="lg:w-1/2 bg-surface-container-highest p-12 flex flex-col justify-center">
@@ -73,46 +104,49 @@ export default function BlogIndex() {
                 </div>
               </div>
             </Link>
-          )}
-        </div>
-      </section>
+          </div>
+        </section>
+      )}
 
       {/* Article Grid */}
       <section className="py-12 px-4 sm:px-6 lg:px-8 bg-surface">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {visibleArticles.map((article, idx) => (
-              <Link key={idx} href={`/blog/${article.slug}`} className="group h-full flex flex-col">
-                <Card className="h-full flex flex-col justify-between transition-transform duration-300 group-hover:-translate-y-2 group-focus-visible:ring-2 ring-primary border border-outline-variant/10 overflow-hidden">
-                  <BlogThumbnail category={article.category} className="aspect-[16/9]" />
-                  <div>
-                    <CardHeader className="pb-4">
-                      <div className="flex justify-between items-center mb-4">
-                        <span className="text-xs font-semibold tracking-wider text-primary uppercase">{article.category}</span>
-                        <span className="text-xs text-on-surface-variant">{article.readTime}</span>
-                      </div>
-                      <CardTitle className="text-2xl leading-tight group-hover:underline underline-offset-2 decoration-primary-fixed/50">{article.title}</CardTitle>
-                    </CardHeader>
-                    <CardContent>
-                      <CardDescription className="text-base line-clamp-3">
-                        {article.excerpt}
-                      </CardDescription>
-                    </CardContent>
-                  </div>
-                  <CardFooter>
-                    <span className="text-sm font-medium text-primary flex items-center group-hover:text-primary-container">
-                      Read Article <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
-                    </span>
-                  </CardFooter>
-                </Card>
-              </Link>
-            ))}
-          </div>
-
+          {filteredArticles.length === 0 ? (
+            <div className="text-center py-16 text-on-surface-variant">
+              <p className="text-lg">No articles found in this category.</p>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {filteredArticles.map((article, idx) => (
+                <Link key={idx} href={`/blog/${article.slug}`} className="group h-full flex flex-col">
+                  <Card className="h-full flex flex-col justify-between transition-transform duration-300 group-hover:-translate-y-2 group-focus-visible:ring-2 ring-primary border border-outline-variant/10 overflow-hidden">
+                    <BlogThumbnail category={article.category} className="aspect-[16/9]" />
+                    <div>
+                      <CardHeader className="pb-4">
+                        <div className="flex justify-between items-center mb-4">
+                          <span className="text-xs font-semibold tracking-wider text-primary uppercase">{article.category}</span>
+                          <span className="text-xs text-on-surface-variant">{article.readTime}</span>
+                        </div>
+                        <CardTitle className="text-2xl leading-tight group-hover:underline underline-offset-2 decoration-primary-fixed/50">{article.title}</CardTitle>
+                      </CardHeader>
+                      <CardContent>
+                        <CardDescription className="text-base line-clamp-3">
+                          {article.excerpt}
+                        </CardDescription>
+                      </CardContent>
+                    </div>
+                    <CardFooter>
+                      <span className="text-sm font-medium text-primary flex items-center group-hover:text-primary-container">
+                        Read Article <ArrowRight className="ml-2 w-4 h-4 transition-transform group-hover:translate-x-1" />
+                      </span>
+                    </CardFooter>
+                  </Card>
+                </Link>
+              ))}
+            </div>
+          )}
         </div>
       </section>
-
-      <AdPlaceholder format="horizontal" className="my-12" />
     </MainLayout>
   );
 }

@@ -1,7 +1,6 @@
 import React from "react";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { SEOHandler } from "@/components/seo/SEOHandler";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import { Breadcrumb } from "@/components/ui/Breadcrumb";
 import { Calendar, Clock, Tag, ChevronRight } from "lucide-react";
 import { BlogThumbnail } from "./BlogThumbnail";
@@ -94,11 +93,7 @@ export function BlogTemplate({
           {intro}
         </div>
 
-        {/* AdSense Placement 1: After Intro */}
-        <div className="mt-16 mb-12">
-          <h2 className="text-xl font-bold text-primary mb-4">Recommended options</h2>
-          <AdPlaceholder label="Strategic Insight" />
-        </div>
+
 
         {/* Main Content Sections */}
         {sections.map((section, index) => (
@@ -111,13 +106,7 @@ export function BlogTemplate({
             <div className="prose prose-lg prose-teal max-w-none text-on-surface-variant">
               {section.content}
             </div>
-            {/* AdSense Placement 2: Mid-Article */}
-            {index === Math.floor(sections.length / 2) - 1 && (
-              <div className="mt-16 mb-12">
-                <h2 className="text-xl font-bold text-primary mb-4">Explore your options</h2>
-                <AdPlaceholder label="Market Comparison" />
-              </div>
-            )}
+
           </div>
         ))}
 
@@ -136,11 +125,7 @@ export function BlogTemplate({
           </section>
         )}
 
-        {/* AdSense Placement 3: Before Conclusion */}
-        <div className="mt-16 mb-12">
-          <h2 className="text-xl font-bold text-primary mb-4">Next steps based on this guide</h2>
-          <AdPlaceholder label="Plan Your Next Step" />
-        </div>
+
 
         {/* Related Calculations discovery */}
         {relatedPSEO.length > 0 && (

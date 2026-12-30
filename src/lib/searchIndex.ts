@@ -146,7 +146,7 @@ export const searchIndex = [
   },
   {
     title: "The Impact of Extra Mortgage Payments",
-    description: "Exact numbers for every extra payment amount from $50 to $1,000.",
+    description: "Estimated numbers for every extra payment amount from $50 to $1,000.",
     url: "/blog/extra-payments-impact",
     category: "Mortgage Guides",
   },

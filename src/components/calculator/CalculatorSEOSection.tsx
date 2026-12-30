@@ -1,5 +1,4 @@
 import React from "react";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import { ChevronRight, HelpCircle, Lightbulb, Info, ArrowRight } from "lucide-react";
 import Link from 'next/link';
 
@@ -94,8 +93,7 @@ export function CalculatorSEOSection({
         </div>
       </section>
 
-      {/* AdSense Placement 2: After Examples */}
-      <AdPlaceholder className="my-12" label="Financial Guide" />
+
 
       {/* Tips Section */}
       <section className="bg-primary/5 rounded-3xl p-8 md:p-12 border border-primary/10">
@@ -131,8 +129,7 @@ export function CalculatorSEOSection({
         </div>
       </section>
 
-      {/* AdSense Placement 3: After FAQ */}
-      <AdPlaceholder className="my-12" label="Advertisement" />
+
 
       {/* Related Calculators & CTA */}
       <section className="bg-surface-container-high rounded-3xl p-8 md:p-16 border border-outline-variant/10 text-center">

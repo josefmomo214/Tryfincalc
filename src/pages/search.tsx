@@ -93,7 +93,7 @@ export default function SearchPage() {
                 {results.length} {results.length === 1 ? 'result' : 'results'} for "{query}"
               </h1>
               <p className="text-on-surface-variant">
-                Find exactly what you need to master your financial journey.
+                Find the calculators and guides for your financial planning.
               </p>
             </div>
           </div>

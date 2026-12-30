@@ -1,6 +1,5 @@
 import React from "react";
 import { cn } from "@/lib/utils";
-import { AdPlaceholder } from "@/components/ads/AdPlaceholder";
 import { ChevronRight, LucideIcon } from "lucide-react";
 import Link from "next/link";
 
@@ -100,12 +99,7 @@ export function CalculatorResultsArea({
         </div>
       )}
       
-      {/* AdSense Placement: Directly Below Results */}
-      <div className="pt-12 border-t border-outline-variant/10">
-        <div className="flex flex-col items-center">
-          <AdPlaceholder format="horizontal" className="w-full mb-8" label="Advertisement" />
-        </div>
-      </div>
+
     </div>
   );
 }

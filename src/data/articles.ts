@@ -64,7 +64,7 @@ const rawArticles: Omit<Article, "author">[] = [
       ]
     },
     content: `
-      <p>Thinking about taking out a $400,000 mortgage? Whether you're buying your first home or upgrading to something larger, knowing your exact <strong>monthly payment on a 400k mortgage</strong> is essential for staying within your budget. In 2026, the real cost of homeownership extends beyond just principal and interest. This guide provides the exact math for a $400,000 loan across multiple terms, income requirements, and the total interest you can expect to pay.</p>
+      <p>Thinking about taking out a $400,000 mortgage? Whether you're buying your first home or upgrading to something larger, knowing your estimated <strong>monthly payment on a 400k mortgage</strong> is essential for staying within your budget. In 2026, the real cost of homeownership extends beyond just principal and interest. This guide provides the exact math for a $400,000 loan across multiple terms, income requirements, and the total interest you can expect to pay.</p>
       <p>For the exact-rate calculation, use the interactive <a href="/calculator/400k-mortgage-monthly-payment-6-5-percent">$400,000 mortgage at 6.5% scenario</a>. It starts with the loan amount, rate, and 30-year term already entered and separates principal and interest from optional property costs.</p>
       
       <div class="bg-primary/5 p-6 rounded-2xl my-8 border border-primary/10">
@@ -623,7 +623,7 @@ const rawArticles: Omit<Article, "author">[] = [
       }
     ],
     content: `
-      <p>For most homeowners, a mortgage is a mysterious black box. You send a check every month, and somehow, thirty years later, you own the house. However, to master your finances, you need to look under the hood. An <strong>amortization schedule</strong> is one of the most useful documents in personal finance, yet most people never take the time to read one. It reveals exactly how every single penny of your payment is split between principal and interest over the life of the loan. Understanding this structure reveals why your balance barely moves in the first decade and how you can save tens of thousands by making small adjustments: especially when weighing a <a href="/blog/fixed-vs-variable-mortgage">fixed vs variable rate</a> for your primary residence. Start by generating your own with an <a href="/amortization-schedule">amortization schedule tool</a>.</p>
+      <p>For most homeowners, a mortgage is a mysterious black box. You send a check every month, and somehow, thirty years later, you own the house. However, to understand your loan, you need to look under the hood. An <strong>amortization schedule</strong> is one of the most useful documents in personal finance, yet most people never take the time to read one. It reveals exactly how every single penny of your payment is split between principal and interest over the life of the loan. Understanding this structure reveals why your balance barely moves in the first decade and how you can save tens of thousands by making small adjustments: especially when weighing a <a href="/blog/fixed-vs-variable-mortgage">fixed vs variable rate</a> for your primary residence. Start by generating your own with an <a href="/amortization-schedule">amortization schedule tool</a>.</p>
 
       <h2>What Is Amortization?</h2>
       <p>In simple terms, amortization is the process of paying off a debt through regular, fixed payments over a set period. Each payment covers two things: the interest owed to the lender and a portion of the original loan balance (the principal). What surprise many borrowers is that the ratio between these two components changes with every payment. This is known as a fully amortizing loan. In the early stages of a mortgage, your payments are heavily weighted toward interest. As the years pass and your balance decreases, the interest portion shrinks, and the principal portion grows. By the time you reach your final payment, almost the entire check goes toward the principal, bringing your balance to zero.</p>
@@ -725,7 +725,7 @@ const rawArticles: Omit<Article, "author">[] = [
     category: "Mortgage Guides",
     readTime: "9 min read",
     title: "$100,000 Mortgage Monthly Payment: Full Breakdown for 2026",
-    excerpt: "What is the monthly payment on a $100,000 mortgage in 2026? See exact payments for every interest rate and term, total interest costs, income requirements, and a full PITI breakdown.",
+    excerpt: "What is the monthly payment on a $100,000 mortgage in 2026? See estimated payments for every interest rate and term, total interest costs, income requirements, and a full PITI breakdown.",
     content: `<p>This guide models a <strong>$100,000 mortgage monthly payment</strong> across selected example rates and terms. It separates principal and interest from editable tax, insurance, and mortgage-insurance inputs and does not claim that the loan amount or rates represent today's market. Use the <a href="/mortgage-calculator">mortgage calculator</a> for your figures or <a href="/calculator/250k-mortgage-monthly-payment-3-5-percent">compare a $250,000 loan at a 3.5% example rate</a>.</p>
 
 <h2>Monthly Payment on a $100,000 Mortgage by Interest Rate</h2>
@@ -846,7 +846,7 @@ const rawArticles: Omit<Article, "author">[] = [
 <h3>What is the total cost of a $100,000 mortgage?</h3>
 <p>Including interest at 6.8%, the total cost to borrow $100,000 over three decades is approximately $135,320 in interest alone.</p>
 
-<h2>Calculate Your Exact Payment</h2>
+<h2>Calculate Your Estimated Payment</h2>
 <p>Enter $100,000 as the loan amount in the <a href="/mortgage-calculator">mortgage calculator</a>, then replace the example rate, term, tax, insurance, and mortgage-insurance inputs with documented figures. The result is a planning estimate rather than an approval or affordability verdict.</p>
 
 <div class="flex flex-col md:flex-row gap-6 my-10 text-center">
@@ -867,7 +867,7 @@ const rawArticles: Omit<Article, "author">[] = [
     category: "Mortgage Guides",
     readTime: "9 min read",
     title: "$200,000 Mortgage Monthly Payment: Full Breakdown for 2026",
-    excerpt: "What is the monthly payment on a $200,000 mortgage in 2026? See exact payments for every interest rate and term, total interest costs, income requirements, and a full PITI breakdown.",
+    excerpt: "What is the monthly payment on a $200,000 mortgage in 2026? See estimated payments for every interest rate and term, total interest costs, income requirements, and a full PITI breakdown.",
     content: `<p>This guide models a $200,000 U.S. mortgage across selected example rates and terms. It shows principal and interest, total interest, and editable estimates for taxes and insurance. The rates are mathematical inputs rather than market claims. For a personalized calculation, use our <a href="/mortgage-calculator">mortgage calculator</a>.</p>
 
 <h2>Monthly Payment on a $200,000 Mortgage by Interest Rate</h2>
@@ -1000,7 +1000,7 @@ const rawArticles: Omit<Article, "author">[] = [
 <h3>How much do I need to put down on a $200,000 mortgage?</h3>
 <p>The table compares 3%, 5%, 10%, and 20% down-payment inputs. Actual minimums and mortgage-insurance terms vary by loan and lender; a larger down payment reduces the loan balance.</p>
 
-<h2>Calculate Your Exact Payment</h2>
+<h2>Calculate Your Estimated Payment</h2>
 <p>Enter $200,000 as the loan amount in the mortgage calculator, then replace the example rate, term, tax, insurance, and mortgage-insurance inputs with documented figures. The output is an estimate based on those inputs.</p>
 
 <div class="flex flex-col md:flex-row gap-6 my-10 text-center">
@@ -1018,7 +1018,7 @@ const rawArticles: Omit<Article, "author">[] = [
     title: "$300,000 Mortgage Monthly Payment: The Complete 2026 Breakdown",
     category: "Mortgage Guides",
     readTime: "9 min read",
-    excerpt: "What is the monthly payment on a $300,000 mortgage in 2026? See exact P&I payments for every interest rate and term, full PITI breakdown, income requirements, and how much total interest you'll pay over the life of the loan.",
+    excerpt: "What is the monthly payment on a $300,000 mortgage in 2026? See estimated P&I payments for every interest rate and term, full PITI breakdown, income requirements, and how much total interest you'll pay over the life of the loan.",
     slug: "300k-mortgage-monthly-payment",
     seoTitle: "300k Mortgage Monthly Payment: 2026 Cost Guide | TryFinCalc",
     seoDescription: "Calculate the payments for a 300,000 mortgage across various terms. Review income requirements for a new home.",
@@ -1209,7 +1209,7 @@ const rawArticles: Omit<Article, "author">[] = [
       <div class="bg-primary p-8 sm:p-12 rounded-[2.5rem] my-16 text-white text-center shadow-2xl relative overflow-hidden group">
         <div class="absolute inset-0 bg-gradient-to-br from-primary via-primary to-primary-hover opacity-95 transition-opacity duration-500 group-hover:opacity-100"></div>
         <div class="relative z-10">
-          <h2 class="text-3xl sm:text-4xl font-manrope font-extrabold mb-6 text-white tracking-tight">Run Your Exact Numbers</h2>
+          <h2 class="text-3xl sm:text-4xl font-manrope font-extrabold mb-6 text-white tracking-tight">Run Your Custom Numbers</h2>
           <p class="mb-10 text-lg sm:text-xl opacity-90 max-w-2xl mx-auto font-medium leading-relaxed">The payment tables above give you a solid starting point, but your actual number depends on your local property tax rate, insurance cost, and exact interest rate. Enter your specific details into the mortgage calculator and see your personalised full breakdown in seconds.</p>
           <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <a href="/mortgage-calculator" class="w-full sm:w-auto bg-white text-primary px-10 py-5 rounded-full font-bold text-lg hover:bg-opacity-90 transition-all shadow-xl hover:shadow-2xl hover:-translate-y-1 block sm:inline-block">Mortgage Calculator →</a>
@@ -1730,7 +1730,7 @@ const rawArticles: Omit<Article, "author">[] = [
       <div class="bg-primary p-12 rounded-[2.5rem] my-16 text-white text-center shadow-2xl relative overflow-hidden">
         <div class="relative z-10">
           <h3 class="text-4xl font-black mb-6">Compare Both Options for Your Situation</h3>
-          <p class="mb-10 opacity-90 max-w-2xl mx-auto text-xl font-medium">Enter your loan amount below to see the exact monthly and lifetime difference between a 15 and 30-year term.</p>
+          <p class="mb-10 opacity-90 max-w-2xl mx-auto text-xl font-medium">Enter your loan amount below to see the estimated monthly and lifetime difference between a 15 and 30-year term.</p>
           <div class="flex flex-col sm:flex-row justify-center gap-6">
             <a href="/mortgage-calculator" class="bg-white text-primary px-12 py-5 rounded-full font-bold text-xl no-underline hover:scale-105 transition-transform shadow-xl">Mortgage Calculator →</a>
             <a href="/amortization-schedule" class="glass-effect text-white border-2 border-white/40 px-12 py-5 rounded-full font-bold text-xl no-underline hover:bg-white/10 transition-all shadow-xl">Amortization Schedule →</a>

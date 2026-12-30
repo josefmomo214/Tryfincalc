@@ -104,7 +104,7 @@ const basePseoData: PSEOParams[] = [
     currency: 'USD',
     showPrefilledCalculator: true,
     customTitle: '$300,000 Mortgage at 6%: Payment and First-Month Interest',
-    customDescription: 'A $300,000 mortgage principal at a 6% example annual rate over 30 years: exact payment, first-month interest, total cost, and an editable calculator.',
+    customDescription: 'A $300,000 mortgage principal at a 6% example annual rate over 30 years: estimated payment, first-month interest, total cost, and an editable calculator.',
     customH1: '$300,000 Mortgage at 6%: Payment and Amortization',
     customIntro: 'This U.S.-dollar mathematical scenario starts with a $300,000 home price and no down payment, so the loan principal is also $300,000. It applies a selected 6% nominal annual interest rate over 30 years. Property tax, insurance, mortgage insurance, association dues, maintenance, closing costs, and lender fees are excluded from the headline payment.',
     scenarioQuestion: 'Why isn’t 6% charged on the original $300,000 every year?',
@@ -160,7 +160,7 @@ const basePseoData: PSEOParams[] = [
     customH1: '$400,000 Mortgage Payment at 6.5%',
     customIntro: `A $400,000 fixed-rate mortgage at a 6.5% example annual interest rate over 30 years has an estimated principal-and-interest payment of <strong>${loanValue(400000, 6.5, 30, 'monthly')}</strong> per month. Total interest is <strong>${loanValue(400000, 6.5, 30, 'totalInterest')}</strong> if the loan runs for the full term. The rate is an editable scenario input, not a statement about available mortgage rates.`,
     customContent: `
-      <h2>Exact payment for the 400k mortgage scenario</h2>
+      <h2>Estimated payment for the 400k mortgage scenario</h2>
       <p>The shared TryFinCalc amortization function calculates a monthly principal-and-interest payment of <strong>${loanValue(400000, 6.5, 30, 'monthly')}</strong>. Across 360 scheduled payments, the estimated total paid is <strong>${loanValue(400000, 6.5, 30, 'totalPaid')}</strong>, including <strong>${loanValue(400000, 6.5, 30, 'totalInterest')}</strong> of interest.</p>
 
       <h2>Why the payment is not $400,000 divided by 360</h2>
@@ -747,7 +747,7 @@ const basePseoData: PSEOParams[] = [
     term: 3, 
     currency: 'USD',
     customTitle: "$10,000 Personal Loan at 10%: Full Repayment Breakdown",
-    customDescription: "What are the monthly payments on a $10,000 personal loan at 10% interest? See exact payments by term, total interest, rate sensitivity, and offer-comparison questions.",
+    customDescription: "What are the monthly payments on a $10,000 personal loan at 10% interest? See estimated payments by term, total interest, rate sensitivity, and offer-comparison questions.",
     customH1: "$10,000 Personal Loan at 10%: Full Repayment Breakdown",
     customIntro: "This illustrative scenario models a $10,000 personal loan at a 10% example annual interest rate. It compares payments and total interest across terms. The rate is an input rather than an available offer, and approval criteria vary by lender. Use the <a href='/loan-calculator'>loan calculator</a> above to adjust the rate and term.",
     customContent: `
@@ -853,7 +853,7 @@ const basePseoData: PSEOParams[] = [
     term: 5, 
     currency: 'USD',
     customTitle: "$25,000 Personal Loan at 8%: Full Repayment Breakdown",
-    customDescription: "What are the monthly payments on a $25,000 personal loan at 8% interest? See exact payments by term, total interest, rate sensitivity, and offer-comparison questions.",
+    customDescription: "What are the monthly payments on a $25,000 personal loan at 8% interest? See estimated payments by term, total interest, rate sensitivity, and offer-comparison questions.",
     customH1: "$25,000 Personal Loan at 8%: Full Repayment Breakdown",
     customIntro: "This illustrative scenario models a $25,000 personal loan at an 8% example annual interest rate. It compares payments and total interest across terms and rates. The rate is an input rather than an available offer, and approval criteria vary by lender. Use the <a href='/loan-calculator'>loan calculator</a> above to adjust the rate and term.",
     customContent: `
@@ -2398,7 +2398,7 @@ const basePseoData: PSEOParams[] = [
 
 <h2>Related Calculators</h2>
 <ul>
-  <li>See the exact monthly payment breakdown on the <a href="/calculator/300k-mortgage-monthly-payment-6-percent">$300,000 mortgage monthly payment page</a>.</li>
+  <li>See the estimated monthly payment breakdown on the <a href="/calculator/300k-mortgage-monthly-payment-6-percent">$300,000 mortgage monthly payment page</a>.</li>
   <li>If you earn around $90,000, see <a href="/calculator/how-much-house-can-i-afford-90k-salary">how much house a $90k salary can afford</a>, or compare to a <a href="/calculator/how-much-house-can-i-afford-100k-salary">$100k salary affordability analysis</a>.</li>
   <li>Use the <a href="/affordability-calculator">affordability calculator</a> to enter your exact income, debts, and down payment.</li>
   <li>Use the <a href="/mortgage-calculator">mortgage calculator</a> to adjust the rate or term.</li>
@@ -3150,7 +3150,7 @@ const basePseoData: PSEOParams[] = [
     term: 25,
     currency: 'EUR',
     customTitle: "€150,000 Mortgage at 3.5%: Monthly Payment & Affordability Guide",
-    customDescription: "€150,000 mortgage at 3.5% over 25 years in. Exact monthly payment, rate table, illustrative affordability check, and Euribor vs fixed rate guidance.",
+    customDescription: "€150,000 mortgage at 3.5% over 25 years. Estimated monthly payment, rate table, illustrative affordability check, and Euribor vs fixed rate guidance.",
     customH1: "€150,000 Mortgage at 3.5%: Monthly Payments for European First-Time Buyers",
     customIntro: "This illustrative scenario models a €150,000 euro-denominated mortgage at a 3.5% example annual interest rate over 25 years. The rate is an editable input rather than a claim about available offers. Taxes, insurance, transaction costs, eligibility, and lender rules are excluded unless explicitly entered.",
     customContent: `
@@ -3255,7 +3255,7 @@ const basePseoData: PSEOParams[] = [
     currency: 'EUR',
     showPrefilledCalculator: true,
     customTitle: '€200,000 Mortgage at 3.5%: Term and Total Interest',
-    customDescription: 'A €200,000 loan principal at a 3.5% selected annual rate: exact 25-year payment, editable euro calculator, and term sensitivity.',
+    customDescription: 'A €200,000 loan principal at a 3.5% selected annual rate: estimated 25-year payment, editable euro calculator, and term sensitivity.',
     customH1: '€200,000 Mortgage at 3.5%: How the Term Changes Cost',
     customIntro: 'This euro-denominated mathematical example starts with a €200,000 property price and no deposit, so the loan principal is €200,000. It applies a selected 3.5% nominal annual interest rate over 25 years. Local taxes, insurance, recurring property charges, transaction costs, maintenance, subsidies, and loan-specific fees are excluded from the headline payment.',
     scenarioQuestion: 'How much does the term change a €200,000 mortgage?',
@@ -3662,7 +3662,7 @@ const phase4bOverrides: Record<string, Partial<PSEOParams>> = {
   '350k-mortgage-monthly-payment-6-5-percent': {
     showPrefilledCalculator: true,
     customTitle: '$350,000 Mortgage at 6.5%: Term and Rate Trade-Offs',
-    customDescription: 'A $350,000 mortgage principal at a 6.5% selected annual rate: exact payment, term and rate comparisons, assumptions, and an editable calculator.',
+    customDescription: 'A $350,000 mortgage principal at a 6.5% selected annual rate: estimated payment, term and rate comparisons, assumptions, and an editable calculator.',
     customH1: '$350,000 Mortgage at 6.5%: Term or Rate?',
     customIntro: 'This mathematical scenario starts with a $350,000 home price and no down payment, so the loan principal is $350,000. It uses a selected 6.5% nominal annual rate and 30-year term. The headline includes principal and interest only.',
     scenarioQuestion: 'Would a shorter term or a different rate change this $350,000 mortgage more?',
@@ -3708,7 +3708,7 @@ const phase4bOverrides: Record<string, Partial<PSEOParams>> = {
   '20k-loan-monthly-payment-10-percent': {
     showPrefilledCalculator: true,
     customTitle: '$20,000 Loan at 10%: Term, Payment and Total Cost',
-    customDescription: 'A $20,000 loan principal at a 10% selected nominal annual note rate: exact payment, term sensitivity, total cost, and an editable calculator.',
+    customDescription: 'A $20,000 loan principal at a 10% selected nominal annual note rate: estimated payment, term sensitivity, total cost, and an editable calculator.',
     customH1: '$20,000 Loan at 10%: How Term Changes Cost',
     customIntro: 'This mathematical example uses a $20,000 principal, a selected 10% nominal annual note rate, and a five-year term. It includes scheduled principal and interest but excludes origination charges and other fees.',
     scenarioQuestion: 'How much does extending a $20,000 loan reduce the payment and increase total interest?',
@@ -3790,7 +3790,7 @@ const phase4bOverrides: Record<string, Partial<PSEOParams>> = {
   '250k-mortgage-monthly-payment-3-5-percent-eur': {
     showPrefilledCalculator: true,
     customTitle: '€250,000 Mortgage at 3.5%: Term and Amount Borrowed',
-    customDescription: 'A €250,000 euro-denominated mortgage at a 3.5% selected annual rate: exact payment, term and deposit comparisons, and an editable calculator.',
+    customDescription: 'A €250,000 euro-denominated mortgage at a 3.5% selected annual rate: estimated payment, term and deposit comparisons, and an editable calculator.',
     customH1: '€250,000 Mortgage at 3.5%: Term or Smaller Principal?',
     customIntro: 'This euro-denominated mathematical scenario starts with a €250,000 property price, no deposit, a €250,000 loan principal, a selected 3.5% nominal annual rate, and a 25-year term. The headline includes principal and interest only.',
     scenarioQuestion: 'Should this €250,000 scenario shorten the term or reduce the amount borrowed?',
@@ -3862,7 +3862,7 @@ export function getPSEOContent(params: PSEOParams, targetCurrency?: 'USD' | 'EUR
       },
       {
         h1: `${formattedAmount} Mortgage: Monthly Payment Breakdown`,
-        intro: `If you're eyeing a house with a ${formattedAmount} price tag and have secured a ${params.rate}% rate, you need to know your exact monthly overhead. Here is how the math works for your ${params.term}-year term.`,
+        intro: `If you're eyeing a house with a ${formattedAmount} price tag and have secured a ${params.rate}% rate, you need to know your estimated monthly overhead. Here is how the math works for your ${params.term}-year term.`,
       },
       {
         h1: `Monthly Payment for ${formattedAmount} at ${params.rate}% Interest`,
