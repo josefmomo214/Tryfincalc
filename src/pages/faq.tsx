@@ -131,7 +131,7 @@ const loanFaqs: FAQItemData[] = [
   {
     question: "What monthly payment can I afford on a personal loan?",
     answer:
-      "A common guideline is to keep total non-mortgage debt payments, including any new personal loan, at or below 15% of your monthly take-home pay. If you bring home $4,000/month, your total non-mortgage loan payments should not exceed $600. This preserves room for housing costs, savings, and emergencies. Personal finance experts typically recommend keeping debt payments as low as possible; the 15% ceiling is a maximum, not a target. Paying off existing debt before taking a new loan gives you more room.",
+      "A common guideline is to keep total non-mortgage debt payments, including any new personal loan, at or below 15% of your monthly take-home pay. If you bring home $4,000/month, your total non-mortgage loan payments should not exceed $600. This preserves room for housing costs, savings, and emergencies. Keeping debt payments as low as possible leaves more room for housing costs, savings, and emergencies; the 15% ceiling is a maximum, not a target. Paying off existing debt before taking a new loan gives you more room.",
     answerNode: (
       <>
         A practical guideline: keep total non-mortgage debt payments at or below 15% of monthly take-home pay. On $4,000/month take-home, that is $600 maximum across all loans. Lower is always better.{" "}

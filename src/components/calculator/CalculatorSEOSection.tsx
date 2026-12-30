@@ -60,8 +60,7 @@ export function CalculatorSEOSection({
         </div>
       </section>
 
-      {/* AdSense Placement 1: After Intro */}
-      <AdPlaceholder className="my-12" label="Market Insights" />
+
 
       {/* How it Works Section */}
       <section className="bg-surface-container-lowest rounded-3xl p-8 md:p-12 border border-outline-variant/10">
@@ -102,7 +101,7 @@ export function CalculatorSEOSection({
       <section className="bg-primary/5 rounded-3xl p-8 md:p-12 border border-primary/10">
         <div className="flex items-center gap-3 mb-8 text-primary">
           <Lightbulb className="w-6 h-6" />
-          <h2 className="text-2xl md:text-3xl font-manrope font-bold m-0">Expert Financial Tips</h2>
+          <h2 className="text-2xl md:text-3xl font-manrope font-bold m-0">How to use this result</h2>
         </div>
         <ul className="grid sm:grid-cols-2 gap-6 list-none p-0 m-0">
           {tips.map((tip, idx) => (
@@ -145,7 +144,7 @@ export function CalculatorSEOSection({
         {relatedBlogs.length > 0 && (
           <div className="mb-12">
             <h3 className="text-xl font-bold text-primary mb-6 flex items-center justify-center gap-2">
-              <Lightbulb className="w-5 h-5 text-secondary" /> Expert Guides for this Tool
+              <Lightbulb className="w-5 h-5 text-secondary" /> Guides for this tool
             </h3>
             <div className="flex flex-wrap justify-center gap-4">
                {relatedBlogs.map((blog, idx) => (

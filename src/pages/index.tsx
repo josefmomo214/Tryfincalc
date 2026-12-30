@@ -59,10 +59,10 @@ const CALCULATORS = [
 ];
 
 const TRUST_POINTS = [
-  "All calculations run in your browser: your data never leaves your screen",
+  "Calculator inputs are processed in your browser and are not submitted by the calculation forms",
   ACCURACY,
   "US-first illustrative assumptions; USD and EUR display options",
-  "No sign-up. No email. No paywall. Free forever.",
+  "No sign-up. No email. No paywall.",
 ];
 
 const USE_CASES = [
@@ -107,7 +107,7 @@ export default function HomePage() {
     <MainLayout>
       <SEOHandler
         title="Free Mortgage & Loan Calculators | TryFinCalc"
-        description="Calculate your exact monthly payment, total interest, and home affordability in seconds. Free calculators for the US and Europe. No sign-up required."
+        description="Estimate your monthly payment, total interest, and home affordability with transparent assumptions. Free calculators with USD and EUR display options. No sign-up required."
         canonicalUrl="https://tryfincalc.com"
         structuredData={homeSchemas}
       />

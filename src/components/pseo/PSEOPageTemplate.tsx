@@ -155,7 +155,7 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
         )}
 
         {/* AdSense Placement 1 */}
-        {/* <ins className="adsbygoogle" style={{display: 'block'}} data-ad-client="ca-pub-XXXX" data-ad-slot="XXXX" data-ad-format="auto" data-full-width-responsive="true"></ins> */}
+
         <AdPlaceholder className="mb-20" format="horizontal" />
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -189,7 +189,7 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
               </div>
             </section>
 
-            {/* Expert Tips Section */}
+            {/* Guidance Section */}
             <section>
               <h3 className="text-3xl font-display font-bold text-primary mb-8 flex items-center gap-3">
                 <Lightbulb className="w-8 h-8 text-secondary" /> Key Considerations
@@ -242,8 +242,7 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
                 </div>
               </section>
 
-              {/* AdSense Placement 2 */}
-              <AdPlaceholder label="Today's Lowest Rates" />
+
             </div>
           )}
         </div>
@@ -262,8 +261,7 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
           </div>
         </section>
 
-        {/* AdSense Placement 3 */}
-        {/* <ins className="adsbygoogle" style={{display: 'block'}} data-ad-client="ca-pub-XXXX" data-ad-slot="XXXX" data-ad-format="auto" data-full-width-responsive="true"></ins> */}
+
         <AdPlaceholder className="my-20" />
 
         {/* Improved CTA Section */}
@@ -310,7 +308,7 @@ export function PSEOPageTemplate({ params }: PSEOPageTemplateProps) {
               {/* Related Blog Article */}
               <div>
                  <h3 className="text-xl font-bold text-primary mb-6 flex items-center gap-2">
-                    <Info className="w-5 h-5" /> Expert Guidance
+                    <Info className="w-5 h-5" /> Reading this scenario
                  </h3>
                  <div className="bg-primary/5 rounded-2xl p-6 border border-primary/10">
                     <p className="text-sm text-on-surface-variant mb-4 font-medium italic">

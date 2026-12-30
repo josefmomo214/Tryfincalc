@@ -6,7 +6,7 @@ export default function Contact() {
   return (
     <MainLayout>
       <SEOHandler 
-        title="Contact TryFinCalc: Get Expert Financial Advice | TryFinCalc"
+        title="Contact TryFinCalc | TryFinCalc"
         description="Contact TryFinCalc with questions, feedback or calculator requests."
         canonicalUrl="https://tryfincalc.com/contact"
         noindex={true}

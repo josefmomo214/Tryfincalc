@@ -3952,7 +3952,7 @@ export function getPSEOContent(params: PSEOParams, targetCurrency?: 'USD' | 'EUR
       ? `How Much House Can I Afford with a ${formattedSalary} Salary?`
       : `${formattedAmount} ${params.type === 'mortgage' ? 'Mortgage' : 'Loan'} Monthly Payment at ${params.rate}%`),
     h1: params.customH1 || selectedPhrasing.h1,
-    description: params.customDescription || `Detailed calculation for a ${formattedAmount} ${params.type} at ${params.rate}% interest. See monthly payments, total cost, and expert tips.`,
+    description: params.customDescription || `Detailed calculation for a ${formattedAmount} ${params.type} at ${params.rate}% interest. See monthly payments, total cost, and stated assumptions.`,
     intro: params.customIntro || selectedPhrasing.intro,
     body: applyPseoEditorialLinks(params.customContent),
     tips: tips[params.type],

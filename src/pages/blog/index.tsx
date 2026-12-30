@@ -20,7 +20,7 @@ export default function BlogIndex() {
   return (
     <MainLayout>
       <SEOHandler 
-        title="Mortgage Guides & Financial Market Insights 2026 | TryFinCalc"
+        title="Mortgage and Loan Guides | TryFinCalc"
         description="Read guides to mortgage payments, loan costs, refinancing and home purchase budgeting."
         canonicalUrl="https://tryfincalc.com/blog"
       />

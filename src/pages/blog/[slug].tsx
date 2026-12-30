@@ -194,7 +194,7 @@ export default function BlogPost({ article, recentArticles }: BlogPostProps) {
           <div className="flex justify-between items-end mb-10">
             <div>
               <h2 className="text-3xl font-manrope font-bold text-primary mb-2">Continue your journey</h2>
-              <p className="text-on-surface-variant">More expert guides to help you master your finances.</p>
+              <p className="text-on-surface-variant">More guides with worked examples and stated assumptions.</p>
             </div>
             <Link href="/blog" className="hidden sm:block text-primary font-medium hover:underline underline-offset-4">
               View all guides

@@ -15,7 +15,7 @@ export default function TermsOfService() {
       
       <div className="max-w-4xl mx-auto py-20 px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-manrope font-bold text-primary mb-4">Terms of Service</h1>
-        <p className="text-on-surface-variant mb-8 text-sm">Last updated: April 4, 2026</p>
+        <p className="text-on-surface-variant mb-8 text-sm">Last updated: December 30, 2026</p>
 
         {/* Table of Contents */}
         <div className="bg-surface-container-low p-6 rounded-2xl mb-12 border border-outline-variant/30">
@@ -206,9 +206,9 @@ export default function TermsOfService() {
           <h2 id="advertising" className="text-2xl font-manrope font-bold text-primary mt-12 mb-4 scroll-mt-24">8. Advertising</h2>
           <p>{FUNDING}</p>
           <p>
-            TryFinCalc may display advertisements served by Google AdSense and potentially other 
+            Advertising approval is pending; if approved and enabled, TryFinCalc may display advertisements served by Google AdSense and potentially other 
             advertising partners. These advertisements are served by third parties and are not 
-            endorsed or verified by TryFinCalc.
+            endorsed or verified by TryFinCalc. Cookie consent is managed via CookieYes.
           </p>
           <p>
             Advertisements displayed on TryFinCalc are clearly distinguished from editorial content. 

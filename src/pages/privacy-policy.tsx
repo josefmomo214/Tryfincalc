@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
       <div className="max-w-4xl mx-auto py-20 px-4 sm:px-6 lg:px-8">
         <h1 className="text-4xl font-manrope font-bold text-primary mb-4">Privacy Policy</h1>
-        <p className="text-on-surface-variant mb-8 text-sm">Last updated: June 2, 2026</p>
+        <p className="text-on-surface-variant mb-8 text-sm">Last updated: December 30, 2026</p>
 
         {/* Table of Contents */}
         <div className="bg-surface-container-low p-6 rounded-2xl mb-12 border border-outline-variant/30">
@@ -48,7 +48,7 @@ export default function PrivacyPolicy() {
         <div className="prose prose-teal max-w-none text-on-surface-variant leading-relaxed">
           <p>
             TryFinCalc (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) operates tryfincalc.com: a free financial calculator
-            platform. This Privacy Policy explains what information we collect when you use our site,
+            platform. TryFinCalc is operated by Youssef Aaouam, based in Belgium. Privacy contact: <a href="mailto:privacy@tryfincalc.com" className="text-primary hover:underline">privacy@tryfincalc.com</a>. This Privacy Policy explains what information we collect when you use our site,
             how we use it, and what rights you have. We have written it in plain English so you can
             actually understand it.
           </p>
@@ -70,7 +70,7 @@ export default function PrivacyPolicy() {
 
           <h3 className="text-lg font-bold text-on-surface mt-8 mb-3 font-manrope">Information You Send Us Directly</h3>
           <p>
-            If you email us or use a contact form, we receive your name, email address, and the
+            If you email us, we receive your email address and the
             content of your message. We use that information only to reply to you.
           </p>
 
@@ -91,8 +91,8 @@ export default function PrivacyPolicy() {
 
           <h3 className="text-lg font-bold text-on-surface mt-8 mb-3 font-manrope">Strictly Necessary Cookies</h3>
           <p>
-            These cookies make the site work. They remember your display preferences such as
-            light or dark mode and your currency choice (USD or EUR). Without them the site
+            These cookies and browser storage make the site work. They remember your display preferences such as
+            light or dark mode (stored in browser localStorage under the key &quot;theme&quot;) and your currency choice (USD or EUR, stored in a browser cookie named fincalc_currency). Without them the site
             cannot function correctly, so they are always active.
           </p>
 
@@ -154,7 +154,7 @@ export default function PrivacyPolicy() {
           <h3 className="text-lg font-bold text-on-surface mt-8 mb-3 font-manrope">Cookie Consent (EU / EEA Visitors)</h3>
           <p>
             If you are visiting from the European Union, European Economic Area, or another
-            jurisdiction that requires prior cookie consent, a consent banner will appear on your
+            jurisdiction that requires prior cookie consent, a consent banner managed by <strong>CookieYes</strong> will appear on your
             first visit. Non-essential cookies (analytics and advertising) will only be set after
             you provide consent. You can change your preferences at any time by clicking
             &quot;Cookie Settings&quot; in the footer.
@@ -173,7 +173,7 @@ export default function PrivacyPolicy() {
           </ul>
           <p>
             We do <strong>not</strong> sell your personal information. We do not share your data
-            with any third party except Google (for analytics and advertising as described above).
+            with any third party except Google (for analytics and advertising as described above), CookieYes (for consent management), and the hosting provider (for web hosting and infrastructure).
             We never receive the financial figures you enter into our calculators: they never
             leave your device.
           </p>
@@ -222,7 +222,7 @@ export default function PrivacyPolicy() {
           {/* 6. Third-Party Services and Advertising Disclosure */}
           <h2 id="third-party-services" className="text-2xl font-manrope font-bold text-primary mt-12 mb-4 scroll-mt-24">6. Third-Party Services and Advertising Disclosure</h2>
           <p>
-            TryFinCalc is a free service supported by advertising. We work with the following
+            TryFinCalc is free to use. Advertising approval is pending; if approved and enabled, advertising may support the site. We work with the following
             third-party services, each of which has its own privacy policy:
           </p>
           <ul>
@@ -242,6 +242,15 @@ export default function PrivacyPolicy() {
                 Google Privacy Policy
               </a>
             </li>
+            <li>
+              <strong>CookieYes</strong>: manages cookie consent preferences and records user consent choices.{" "}
+              <a href="https://www.cookieyes.com/privacy-policy/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-bold">
+                CookieYes Privacy Policy
+              </a>
+            </li>
+            <li>
+              <strong>Hosting Provider</strong>: provides secure web hosting and infrastructure to serve site files.
+            </li>
           </ul>
           <p>
             When you click an external link on TryFinCalc: such as to the Consumer Financial
@@ -256,8 +265,7 @@ export default function PrivacyPolicy() {
           <h2 id="data-retention" className="text-2xl font-manrope font-bold text-primary mt-12 mb-4 scroll-mt-24">7. Data Retention</h2>
           <p>
             We keep email correspondence for up to 2 years and then delete it. Analytics data
-            is retained according to Google Analytics&apos; standard retention settings (14 months by
-            default).
+            is retained according to the retention settings configured in our Google Analytics property.
           </p>
           <p>
             We retain no financial data from our calculators: because we never receive any.

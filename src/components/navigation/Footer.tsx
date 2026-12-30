@@ -17,7 +17,7 @@ export function Footer() {
               <Logo />
             </Link>
             <p className="text-sm text-on-surface-variant mb-6 leading-relaxed max-w-xs">
-              Premium financial calculators for the modern professional. Fast, accurate, and completely free.
+              Free mortgage and loan calculators with transparent assumptions, formulas and limits.
             </p>
           </div>
 

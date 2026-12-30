@@ -104,11 +104,11 @@ export default function MortgageCalculator() {
             </div>
           </section>
 
-          {/* Expert Guidance Section */}
+          {/* Guidance Section */}
           <section className="mt-24 mb-20">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div>
-                <h2 className="text-4xl font-manrope font-bold text-primary mb-6">Expert Mortgage Planning</h2>
+                <h2 className="text-4xl font-manrope font-bold text-primary mb-6">Planning with the full cost in view</h2>
                 <p className="text-xl text-on-surface-variant leading-relaxed">
                   Planning your mortgage requires a full picture of your out-of-pocket expenses. Our advanced calculator helps you factor in the often-forgotten costs like property taxes and insurance fees across any market.
                 </p>
