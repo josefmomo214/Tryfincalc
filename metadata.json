@@ -1,0 +1,7 @@
+{
+  "name": "Tryfincalc",
+  "description": "Comprehensive financial calculators, mortgage estimators, rent vs buy analysis, and financial literacy guides.",
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
