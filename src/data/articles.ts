@@ -4773,36 +4773,157 @@ function eligibilityDebtTable(annualIncome: number, monthlyDebts: number[]) {
 
 const articleOverrides: Record<string, Partial<Omit<Article, 'author'>>> = {
   'loan-eligibility-by-income': {
-    title: 'Loan Eligibility by Income: Planning Estimates and Debt Sensitivity',
-    readTime: '9 min read',
-    excerpt: 'See how income and existing monthly debt change a mathematical borrowing estimate, and why the result is not a lender approval decision.',
-    seoTitle: 'Loan Eligibility by Income: Planning Estimates | TryFinCalc',
-    seoDescription: 'Model how income, debts, a selected ratio, rate, and term change an illustrative loan amount without treating it as approval.',
-    structuredData: undefined,
+    title: 'Loan Eligibility by Income: DTI Ratios, Debt Sensitivity and Planning Models',
+    readTime: '10 min read',
+    excerpt: 'Understand how gross income and recurring debt obligations translate into borrowing eligibility through front-end and back-end debt-to-income ratios, with detailed worked examples.',
+    seoTitle: 'Loan Eligibility by Income: DTI Ratios and Planning | TryFinCalc',
+    seoDescription: 'Explore how lenders evaluate income and debt using front-end and back-end DTI ratios, with worked budget examples and CFPB references.',
+    dateModified: '2026-12-31',
     content: `
-      <p>Income is one input in a borrowing decision, not an approval result. This guide uses editable mathematical scenarios to show how gross income and entered monthly debts affect the payment available under a selected planning ratio. It does not predict or guarantee approval.</p>
+      <p>Understanding how personal income and existing recurring debt obligations translate into preliminary borrowing eligibility as a planning estimate requires examining debt-to-income ratios, income documentation standards, and the comprehensive underwriting guidelines applied by financial institutions. Gross income and monthly liabilities form the mathematical foundation of any preliminary mortgage planning model.</p>
 
-      <h2>How income and debt enter this planning estimate</h2>
-      <p>Debt-to-income (DTI) divides monthly debt payments by gross monthly income. Lenders and loan programs can define income, debts, and acceptable ratios differently. The 43% total-debt ratio below is a selected example, not a universal eligibility limit.</p>
-      <p>For a ${formatCurrency(75000, 0)} annual income, the selected ratio allocates ${formatCurrency(75000 / 12 * eligibilityRatio, 0)} to total monthly debt before subtracting existing obligations. With no entered debt, that payment supports an illustrative ${formatCurrency(eligibilityEstimate(75000, 0).loanAmount, 0)} principal at the selected ${eligibilityRate}% annual rate and ${eligibilityTerm}-year term. With ${formatCurrency(600, 0)} of entered monthly debt, the estimate becomes ${formatCurrency(eligibilityEstimate(75000, 600).loanAmount, 0)}.</p>
-
-      <h2>Illustrative loan principal by annual income</h2>
-      <div class="overflow-x-auto my-8 border border-outline-variant rounded-xl">${eligibilityIncomeTable([30000, 50000, 75000, 100000, 150000, 200000])}</div>
-      <p>Every row holds the ratio, nominal annual rate, term, and zero-debt assumption constant. The outputs are planning scenarios, not available offers or lender maximums.</p>
-
-      <h2>How existing debt changes the estimate</h2>
-      <div class="overflow-x-auto my-8 border border-outline-variant rounded-xl">${eligibilityDebtTable(75000, [0, 300, 600, 900])}</div>
-      <p>The table isolates one decision: adding an entered monthly obligation leaves less room for a new payment under the selected ratio. A lender may count or document obligations differently.</p>
-
-      <h2>What this model does not decide</h2>
+      <h2>Front-End Versus Back-End Debt-to-Income Ratios Defined</h2>
+      <p>Debt-to-income (DTI) ratio is a primary metric utilized by lenders and financial planners to evaluate a borrower financial capacity. It is divided into two distinct calculations:</p>
       <ul>
-        <li><strong>Approval:</strong> Credit, income documentation, debts, assets, property, and other criteria vary by lender and loan program.</li>
-        <li><strong>Comfort:</strong> A household budget also needs room for taxes, insurance, maintenance, utilities, savings, and reserves.</li>
-        <li><strong>Price and fees:</strong> A note rate is not the same as APR when fees are present. Compare written offers using the same amount and term.</li>
+        <li><strong>Front-End DTI (Housing Ratio):</strong> Compares the proposed monthly housing payment (covering principal repayment, interest charges, local property taxes, hazard insurance premiums, private mortgage insurance, and community association dues) against the borrower gross monthly income.</li>
+        <li><strong>Back-End DTI (Total Debt Ratio):</strong> Compares all recurring monthly debt payments combined (proposed housing expenses plus existing auto loans, student loans, personal installment loans, and minimum revolving credit card payments) against the borrower gross monthly income.</li>
       </ul>
 
-      <h2>Use the right tool for the next question</h2>
-      <p>This guide explains income-and-debt sensitivity. Use the <a href="/affordability-calculator">Affordability Calculator</a> for a personal home-price estimate, <a href="/income-needed-for-a-house">Income Needed for a House</a> to work backward from a selected property price, and the <a href="/loan-calculator">Loan Calculator</a> to compare a written loan amount, rate, and term.</p>
+      <h2>Gross Income Versus Net Income in Loan Assessment</h2>
+      <p>When evaluating financial qualifications, mortgage lenders assess gross income (earnings before taxes, Social Security, Medicare, retirement account contributions, and healthcare deductions) rather than take-home net pay. Stable income streams, including base salary, verified overtime compensation, bonuses, commission earnings, or self-employment revenue, must be thoroughly documented through W-2 tax forms, federal tax returns, year-to-date pay stubs, and formal employer verification letters. While lenders rely on gross income for qualifying ratios, household budgeting should prioritize net take-home pay to ensure long-term financial comfort.</p>
+
+      <h2>Which Monthly Obligations Count Toward Debt Ratios</h2>
+      <p>Recurring debts included in back-end DTI calculations encompass installment loans, auto financing agreements, student loan obligations, and revolving credit card minimum monthly payments. Alimony and child support obligations also factor into debt calculations when legally mandated. Conversely, routine living expenses such as utility bills, telecommunications, grocery purchases, transportation fuel, and entertainment costs are excluded from DTI computations, making independent household budgeting essential.</p>
+
+      <h2>Worked Example: Gross Income and Debt Budgets</h2>
+      <p>Consider a detailed loan example featuring a gross monthly income of $7,500. Using standard planning benchmarks:</p>
+      <ul>
+        <li>A 28% front-end housing budget equals $2,100 per month ($7,500 multiplied by 0.28).</li>
+        <li>A 36% back-end total-debt budget equals $2,700 per month ($7,500 multiplied by 0.36).</li>
+      </ul>
+      <p>When evaluating existing monthly obligations against the total debt ceiling:</p>
+      <ul>
+        <li>With $600 of other monthly debts, subtracting those obligations from the total debt ceiling ($2,700 minus $600) leaves a back-end housing budget of $2,100.</li>
+        <li>With $1,000 of other monthly debts, subtracting those obligations from the total debt ceiling ($2,700 minus $1,000) reduces the allowable back-end housing budget to $1,700.</li>
+      </ul>
+      <p>For a $75,000 annual income, the selected ratio allocates $2,688 to total monthly debt before subtracting existing obligations. With no entered debt, that payment supports an illustrative $412,241 principal at the selected 6.8% annual rate and 30-year term. With $600 of entered monthly debt, the estimate becomes $320,205.</p>
+
+      <h2>Different Lenders and Loan Products Set Different DTI Limits</h2>
+      <p>It is essential to recognize that different lenders and loan products set different DTI limits. The 28/36 planning figures used across this site are documented illustrative planning assumptions rather than universal approval rules. FHA, VA, USDA, and conventional conforming loan programs each establish distinct maximum ratio thresholds, underwriting flexibilities, and compensating factor guidelines. Criteria vary by lender and loan program, and the calculation does not predict or guarantee approval.</p>
+
+      <h2>Why Eligibility Involves More Than Debt Ratios</h2>
+      <p>Meeting a specific front-end or back-end DTI threshold does not guarantee loan approval. Underwriters evaluate multiple compounding risk factors before issuing a final loan commitment:</p>
+      <ul>
+        <li><strong>Credit History and Scores:</strong> Payment history, credit utilization ratios, and derogatory marks significantly impact borrowing terms and pricing.</li>
+        <li><strong>Down Payment and Loan-to-Value:</strong> Larger down payments reduce lender risk and improve loan approval probabilities.</li>
+        <li><strong>Reserves and Liquid Assets:</strong> Verified cash savings remaining in accounts after closing demonstrate financial cushion against emergencies.</li>
+        <li><strong>Employment Stability:</strong> A stable two-year work history in the same profession or industry supports expected income continuity.</li>
+        <li><strong>Property Appraisals:</strong> The physical condition, market valuation, and insurability of the underlying real estate collateral affect financing approval.</li>
+      </ul>
+
+      <h2>Underwriting Compensating Factors</h2>
+      <p>When debt ratios or credit scores approach program limits, underwriters look for compensating factors such as substantial cash reserves, minimal debt history, stable long-term employment, or a large down payment to approve a loan file.</p>
+
+      <h2>What Strengthens Borrower Eligibility and Debt Management</h2>
+      <p>Borrowers can enhance their financing readiness by systematically reducing outstanding revolving debt, maintaining consistent employment records, accumulating verified liquid reserves, improving credit scores, and organizing complete financial documentation prior to application. Maintaining low credit card utilization and avoiding new installment debt during the home purchase process protects qualifying ratios.</p>
+
+      <h2>Co-Signers and Non-Borrowing Spouses</h2>
+      <p>In situations where individual income or credit history is borderline, co-signers or co-borrowers can strengthen an application by combining income and assets. Underwriters evaluate the combined DTI and lowest middle credit score among all contributing borrowers.</p>
+
+      <h2>Understanding Underwriting Documentation Requirements</h2>
+      <p>Loan underwriting procedures require extensive documentation to verify eligibility. This includes federal tax returns, W-2s, bank statements showing asset accumulation and down payment sources, and written explanations for any credit inquiries or account adjustments. Proper organization streamlines the financing approval timeline.</p>
+
+      <h2>Impact of Self-Employment Income and Deductions</h2>
+      <p>Self-employed borrowers face distinct underwriting scrutiny. Lenders examine net taxable income reported on tax returns rather than gross business revenue. Business write-offs and deductions reduce taxable income, which can lower qualifying DTI ratios even when cash flow is robust.</p>
+
+      <h2>Managing Liabilities Prior to Application</h2>
+      <p>Paying off small installment balances or consolidating revolving accounts can eliminate monthly debt items from back-end DTI calculations, freeing up allowable budget for mortgage qualification.</p>
+
+      <h2>Long-Term Financial Planning and Stability</h2>
+      <p>Preliminary debt-to-income planning provides a mathematical baseline for homeownership readiness. Maintaining adequate cash reserves beyond closing costs and ensuring sustainable monthly cash flow protects household financial security over the multi-decade life of a mortgage contract.</p>
+
+      <h2>Explore Related Tools and Guides</h2>
+      <p>To evaluate your personal financial numbers, use our <a href="/affordability-calculator">Affordability Calculator</a>. For further insights into planning rules, review the <a href="/blog/28-36-rule-explained">28/36 rule explained guide</a>, or continue to our <a href="/blog/how-much-can-i-borrow">borrowing power overview</a>.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau: What is a debt-to-income ratio?</a></li>
+      </ul>
+    `,
+  },
+  'how-much-can-i-borrow': {
+    title: 'How Much Can I Borrow? Monthly Budgets, Principal Conversion and Price Ceilings',
+    readTime: '10 min read',
+    excerpt: 'Calculate borrowing power by starting with a monthly payment budget, converting it to loan principal at a selected rate and term, and adding your down payment.',
+    seoTitle: 'How Much Can I Borrow? Mortgage Affordability and Principal | TryFinCalc',
+    seoDescription: 'Learn how to convert a monthly payment budget into borrowing power, factoring in down payments, rate sensitivity, and ownership costs.',
+    dateModified: '2026-12-31',
+    content: `
+      <p>Determining how much you can borrow for a home purchase begins with establishing a realistic monthly payment budget rather than starting with an arbitrary property price. A disciplined home-buying plan works from monthly cash flow capacity to loan principal, adding verified down payment funds to determine overall purchasing power.</p>
+
+      <h2>Step 1: Establishing the Monthly Payment Budget</h2>
+      <p>The first step in calculating borrowing power is defining a comfortable monthly payment. This payment allocation must encompass principal repayment, financing charges, property taxes, hazard insurance, mortgage insurance, and association fees. Establishing this limit before searching for properties prevents overextension and aligns housing costs with take-home earnings.</p>
+
+      <h2>Step 2: Converting Payment Budget to Principal at Rate and Term</h2>
+      <p>Once a monthly payment budget is established, the mathematics of loan amortization convert that payment into a starting loan amount based on the selected nominal annual interest rate and repayment term. Higher interest rates reduce the principal amount supported by the same monthly payment, while lower rates increase borrowing power.</p>
+
+      <h2>Step 3: Adding the Down Payment for a Total Price Ceiling</h2>
+      <p>After computing the loan principal supported by your payment budget, adding your verified cash down payment yields the total home purchase price ceiling before property taxes and insurance are incorporated into the monthly escrow impound account.</p>
+
+      <h2>Worked Example: Comparing Budget Scenarios</h2>
+      <p>Consider two detailed financing scenarios at a 6.5% annual nominal rate over a 30-year repayment term:</p>
+      <ul>
+        <li>A $2,100 monthly payment budget supports about $332,243 of loan principal. Adding a $50,000 cash down payment produces a total price ceiling of $382,243 before property taxes and insurance.</li>
+        <li>A $1,700 monthly payment budget supports about $268,958 of loan principal. Adding the same $50,000 cash down payment yields a total price ceiling of $318,958.</li>
+      </ul>
+
+      <h2>Why Taxes, Insurance, HOA, and PMI Shrink Usable Budget</h2>
+      <p>When qualifying for a mortgage, lenders evaluate your total monthly housing payment (PITI plus HOA and PMI). If local property taxes and hazard insurance premiums are high in your chosen municipality, a larger slice of your gross monthly budget is absorbed by escrow items, leaving less borrowing capacity for loan principal and interest.</p>
+
+      <h2>Interest Rate Sensitivity and Affordability Impact</h2>
+      <p>Borrowing power is highly sensitive to interest rate fluctuations. A 1% increase in mortgage rates increases monthly payments significantly, which reduces the maximum loan principal supported by the same monthly budget. Monitoring rate trends and testing multiple rate scenarios is essential when timing a purchase decision.</p>
+
+      <h2>Adjustable-Rate Mortgages (ARMs) Versus Fixed-Rate Loans</h2>
+      <p>Borrowers exploring maximum borrowing power sometimes evaluate adjustable-rate mortgages (ARMs). While initial introductory rates on ARMs are frequently lower than 30-year fixed rates, future rate adjustments introduce interest rate risk that must be modeled carefully against long-term household budgets.</p>
+
+      <h2>Comparing 15-Year and 30-Year Repayment Terms</h2>
+      <p>Choosing between a 15-year and a 30-year mortgage impacts both monthly payment requirements and total lifetime interest expense. A 15-year term requires higher monthly payments but amortizes principal much faster and charges substantially less total interest, whereas a 30-year term maximizes monthly cash flow flexibility at the cost of higher overall interest charges.</p>
+
+      <h2>Loan-to-Value Ratios and Mortgage Insurance Removal</h2>
+      <p>The size of your down payment relative to the home purchase price establishes your loan-to-value (LTV) ratio. Conventional loans with down payments below 20% require private mortgage insurance (PMI), which adds an extra monthly fee until sufficient equity is accumulated.</p>
+
+      <h2>Debt-to-Income Ratio Sensitivity and Limits</h2>
+      <p>Borrowing power calculations must align with acceptable debt-to-income limits. Even if a budget feels comfortable, lender underwriting rules restrict maximum monthly debt ratios based on loan product requirements and borrower credit profiles. Different lenders and loan programs enforce distinct qualifying criteria.</p>
+
+      <h2>Property Inspection Reserves and Maintenance Planning</h2>
+      <p>Beyond monthly mortgage payments and closing costs, homeowners must budget for ongoing maintenance and emergency repairs. Financial advisors recommend reserving 1% to 2% of the home value annually to cover unexpected structural or mechanical upkeep.</p>
+
+      <h2>Shopping Multiple Lenders and Comparing Loan Estimates</h2>
+      <p>Borrowing power and loan terms vary across financial institutions. Securing written Loan Estimates from multiple lenders allows borrowers to compare interest rates, origination fees, discount points, and closing costs side by side to ensure competitive terms.</p>
+
+      <h2>Obtaining Pre-Approval Before House Hunting</h2>
+      <p>Transitioning from self-assessment borrowing power estimates to a formal pre-approval letter from a licensed lender provides verified financing figures. Pre-approval letters confirm that income, credit, and assets have been reviewed by an underwriting professional.</p>
+
+      <h2>Understanding Underwriting Verification Standards</h2>
+      <p>Underwriting procedures verify every component of financial capacity, including W-2 forms, tax returns, bank statements, and employment verification history. Ensuring financial records are accurate and complete prevents delays during underwriting.</p>
+
+      <h2>Closing Costs, Transfer Taxes, and Cash Reserves Beyond Down Payment</h2>
+      <p>Purchasing a home requires liquidity beyond the down payment. Closing transactions require funds for loan origination fees, title insurance, appraisal charges, transfer taxes, and prepaid escrow items, as well as verified cash reserves remaining after closing. Factoring these one-time expenses into upfront savings prevents unexpected cash flow shortages at settlement.</p>
+
+      <h2>Down Payment Sources and Gift Funds</h2>
+      <p>Verified down payment funds may originate from personal savings, investment accounts, or eligible family gift funds. Loan programs require strict paper trails and gift letters to confirm that contributed funds are non-repayable grants rather than un-disclosed loans.</p>
+
+      <h2>Evaluating Long-Term Financial Commitment</h2>
+      <p>Borrowing power models show what financing is mathematically possible, but long-term financial health requires balancing monthly housing commitments with retirement savings, emergency reserves, career flexibility, and lifestyle goals.</p>
+
+      <h2>Explore Related Tools and Guides</h2>
+      <p>To test your own figures, use our <a href="/affordability-calculator">Affordability Calculator</a>. For detailed income and debt guidelines, review the <a href="/blog/loan-eligibility-by-income">loan eligibility by income guide</a>, or calculate monthly payments using our <a href="/monthly-payment-calculator">monthly payment calculator</a>.</p>
+
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau: What is a debt-to-income ratio?</a></li>
+        <li><a href="https://www.consumerfinance.gov/owning-a-home/prepare/figure-out-how-much-you-want-to-spend/" target="_blank" rel="noopener noreferrer">Consumer Financial Protection Bureau: Figure out how much you want to spend</a></li>
+      </ul>
     `,
   },
   '2026-homebuyers-playbook': {
