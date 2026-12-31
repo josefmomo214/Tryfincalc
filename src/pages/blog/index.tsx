@@ -14,17 +14,11 @@ export async function getStaticProps() {
 
 const CATEGORIES = [
   "All",
-  "Mortgage Guides",
-  "Financial Planning",
-  "Affordability",
-  "Guide",
-  "Refinance",
-  "Home Buying",
-  "Financial Guides",
-  "Mortgages",
-  "Loan Guides",
-  "Debt Management",
-  "Home Loans"
+  "Mortgage Payments",
+  "Affordability & Home Buying",
+  "Refinancing & Payoff",
+  "Loans & Debt",
+  "Planning & Decisions"
 ];
 
 export default function BlogIndex() {

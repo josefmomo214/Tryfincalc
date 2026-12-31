@@ -14,8 +14,8 @@ export default function AmortizationSchedule() {
   const { currency } = useDisplayCurrency();
 
   const [loanAmount, setLoanAmount] = useState(250000);
-  const [interestRate, setInterestRate] = useState(3.75);
-  const [loanTerm, setLoanTerm] = useState(20);
+  const [interestRate, setInterestRate] = useState(6.5);
+  const [loanTerm, setLoanTerm] = useState(30);
   const [showFullSchedule, setShowFullSchedule] = useState(false);
   const schedule = generateAmortizationSchedule(loanAmount, interestRate, loanTerm);
   const [isCalculated, setIsCalculated] = useState(true);

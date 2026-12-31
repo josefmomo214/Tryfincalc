@@ -14,8 +14,8 @@ export default function MonthlyPaymentCalculator() {
   const { currency } = useDisplayCurrency();
 
   const [amount, setAmount] = useState(250000);
-  const [rate, setRate] = useState(3.75);
-  const [years, setYears] = useState(25);
+  const [rate, setRate] = useState(6.5);
+  const [years, setYears] = useState(30);
 
 
 

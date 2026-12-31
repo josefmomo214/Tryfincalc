@@ -19,54 +19,26 @@ interface BlogThumbnailProps {
 }
 
 const categoryMap: Record<string, { icon: React.ReactNode; color: string }> = {
-  "Mortgages": { 
-    icon: <Home className="w-1/3 h-1/3" />, 
-    color: "from-blue-500/20 to-teal-500/20" 
-  },
-  "Mortgage Guides": { 
+  "Mortgage Payments": { 
     icon: <Home className="w-1/3 h-1/3" />, 
     color: "from-blue-600/20 to-indigo-500/20" 
   },
-  "Investing": { 
-    icon: <TrendingUp className="w-1/3 h-1/3" />, 
-    color: "from-emerald-500/20 to-teal-500/20" 
-  },
-  "Real Estate": { 
-    icon: <PieChart className="w-1/3 h-1/3" />, 
-    color: "from-indigo-500/20 to-blue-500/20" 
-  },
-  "Home Loans": { 
-    icon: <Calculator className="w-1/3 h-1/3" />, 
-    color: "from-cyan-500/20 to-blue-600/20" 
-  },
-  "Loan Guides": { 
-    icon: <Calculator className="w-1/3 h-1/3" />, 
-    color: "from-blue-500/20 to-cyan-500/20" 
-  },
-  "Financial Planning": { 
-    icon: <Wallet className="w-1/3 h-1/3" />, 
-    color: "from-teal-500/20 to-emerald-600/20" 
-  },
-  "Debt Management": { 
-    icon: <Briefcase className="w-1/3 h-1/3" />, 
-    color: "from-slate-500/20 to-blue-500/20" 
-  },
-  "Personal Finance": { 
-    icon: <Gem className="w-1/3 h-1/3" />, 
-    color: "from-purple-500/20 to-indigo-500/20" 
-  },
-  "Affordability": { 
+  "Affordability & Home Buying": { 
     icon: <PieChart className="w-1/3 h-1/3" />, 
     color: "from-amber-500/20 to-orange-500/20" 
   },
-  "Refinance": { 
+  "Refinancing & Payoff": { 
     icon: <TrendingUp className="w-1/3 h-1/3" />, 
     color: "from-lime-500/20 to-emerald-500/20" 
   },
-  "Home Buying": { 
-    icon: <BookOpen className="w-1/3 h-1/3" />, 
-    color: "from-rose-500/20 to-pink-500/20" 
-  }
+  "Loans & Debt": { 
+    icon: <Calculator className="w-1/3 h-1/3" />, 
+    color: "from-blue-500/20 to-cyan-500/20" 
+  },
+  "Planning & Decisions": { 
+    icon: <Wallet className="w-1/3 h-1/3" />, 
+    color: "from-teal-500/20 to-emerald-600/20" 
+  },
 };
 
 export function BlogThumbnail({ category, className, isFeatured = false }: BlogThumbnailProps) {

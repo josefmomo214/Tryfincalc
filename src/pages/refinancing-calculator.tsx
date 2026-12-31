@@ -14,9 +14,9 @@ export default function RefinancingCalculator() {
   const { currency } = useDisplayCurrency();
 
   const [balance, setBalance] = useState(250000);
-  const [currentRate, setCurrentRate] = useState(4.5);
+  const [currentRate, setCurrentRate] = useState(6.5);
   const [yearsRemaining, setYearsRemaining] = useState(20);
-  const [newRate, setNewRate] = useState(3.2);
+  const [newRate, setNewRate] = useState(5.5);
   const [newTerm, setNewTerm] = useState(20);
   const [fees, setFees] = useState(5500);
 

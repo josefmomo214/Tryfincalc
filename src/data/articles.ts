@@ -143,7 +143,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "The 2026 Homebuyer's Playbook: Exact Strategies to Buy Smart This Year",
-    category: "Financial Planning",
+    category: "Affordability & Home Buying",
     readTime: "14 min read",
     excerpt: "A complete homebuying guide covering affordability calculations, mortgage pre-approval, offer tactics, home inspection strategy, and rate-lock questions.",
     slug: "2026-homebuyers-playbook",
@@ -352,7 +352,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How to Calculate Mortgage Payments: A Complete Guide",
-    category: "Mortgages",
+    category: "Mortgage Payments",
     readTime: "7 min read",
     excerpt: "Learn exactly how mortgage payments are calculated (principal, interest, taxes, and insurance) with real examples, a step-by-step formula, and tips to lower your monthly bill.",
     slug: "mortgage-payment-guide",
@@ -462,7 +462,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How Much House Can I Afford in 2026?",
-    category: "Affordability",
+    category: "Affordability & Home Buying",
     readTime: "8 min read",
     excerpt: "Find out how much house you can afford in 2026 using the 28/36 rule, real income examples from $50k to $200k, and a free affordability calculator.",
     slug: "how-much-house-can-i-afford",
@@ -557,7 +557,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "What Is an Amortization Schedule? A Complete Guide",
-    category: "Guide",
+    category: "Mortgage Payments",
     readTime: "8 min read",
     excerpt: "Learn what an amortization schedule is, how to read one, and how it shows the exact split between principal and interest for every payment over the life of your loan: with real examples.",
     slug: "amortization-schedule-explained",
@@ -722,7 +722,7 @@ const rawArticles: Omit<Article, "author">[] = [
     slug: "100k-mortgage-monthly-payment",
     seoTitle: "100k Mortgage Monthly Payment: 2026 Cost Guide | TryFinCalc",
     seoDescription: "Calculate the monthly payment for a 100,000 mortgage in 2026. Review total interest over different terms.",
-    category: "Mortgage Guides",
+    category: "Mortgage Payments",
     readTime: "9 min read",
     title: "$100,000 Mortgage Monthly Payment: Full Breakdown for 2026",
     excerpt: "What is the monthly payment on a $100,000 mortgage in 2026? See estimated payments for every interest rate and term, total interest costs, income requirements, and a full PITI breakdown.",
@@ -864,7 +864,7 @@ const rawArticles: Omit<Article, "author">[] = [
     slug: "200k-mortgage-monthly-payment",
     seoTitle: "200k Mortgage Monthly Payment: 2026 Cost Guide | TryFinCalc",
     seoDescription: "Model a $200,000 mortgage payment across editable rates, terms, taxes, insurance, and planning-ratio assumptions.",
-    category: "Mortgage Guides",
+    category: "Mortgage Payments",
     readTime: "9 min read",
     title: "$200,000 Mortgage Monthly Payment: Full Breakdown for 2026",
     excerpt: "What is the monthly payment on a $200,000 mortgage in 2026? See estimated payments for every interest rate and term, total interest costs, income requirements, and a full PITI breakdown.",
@@ -1223,7 +1223,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How Much Can I Borrow Based on My Income? A 2026 Guide",
-    category: "Affordability",
+    category: "Affordability & Home Buying",
     readTime: "8 min read",
     excerpt: "Explore how income and existing debts change an illustrative borrowing estimate, with editable ratio scenarios from $30k to $200k salary.",
     slug: "loan-eligibility-by-income",
@@ -1347,7 +1347,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "Total Interest Paid on a Loan: What It Really Costs to Borrow",
-    category: "Loan Guides",
+    category: "Loans & Debt",
     readTime: "8 min read",
     excerpt: "Discover how much total interest you will pay on your mortgage, auto loan, or personal loan: with real examples, comparison tables, and proven strategies to reduce your total interest cost significantly.",
     slug: "total-interest-explained",
@@ -1466,7 +1466,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "The Monthly Payment Formula: How to Calculate Any Loan Payment",
-    category: "Financial Planning",
+    category: "Mortgage Payments",
     readTime: "8 min read",
     excerpt: "Learn the exact formula used to calculate monthly loan and mortgage payments: with step-by-step examples for personal loans, auto loans, and mortgages, plus a free calculator to check your math instantly.",
     slug: "monthly-payment-formula",
@@ -1582,7 +1582,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "15-Year vs. 30-Year Mortgage: Which Is Right for You in 2026?",
-    category: "Mortgage Guides",
+    category: "Mortgage Payments",
     readTime: "9 min read",
     excerpt: "15-year or 30-year mortgage, which should you choose in 2026? We compare monthly payments, total interest, break-even points, and the exact scenarios where each term wins: with real numbers for loan amounts from $200k to $600k.",
     slug: "15-vs-30-year-mortgage",
@@ -1741,7 +1741,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "When Does Refinancing Your Mortgage Actually Make Sense?",
-    category: "Refinance",
+    category: "Refinancing & Payoff",
     readTime: "11 min read",
     excerpt: "Refinancing can save you thousands, but only if the timing is right. Learn the break-even formula, the 1% rule, real savings examples, and exactly when refinancing costs more than it saves.",
     slug: "when-to-refinance",
@@ -1894,7 +1894,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "Rent vs. Buy in 2026: An Honest Look at Both Sides",
-    category: "Financial Planning",
+    category: "Planning & Decisions",
     readTime: "12 min read",
     excerpt: "Is it better to rent or buy a home in 2026? We break down the real costs, the break-even timeline, the price-to-rent ratio, and how to decide based on your market and life situation: not generic rules.",
     slug: "rent-vs-buy-2026",
@@ -2090,7 +2090,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How Much Do You Really Need for a Down Payment?",
-    category: "Home Buying",
+    category: "Affordability & Home Buying",
     readTime: "9 min read",
     excerpt: "Compare editable 3%–20% down-payment scenarios, mortgage-insurance inputs, saving timelines, and questions to verify with a lender or program administrator.",
     slug: "down-payment-guide",
@@ -2530,7 +2530,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "Fixed vs. Variable Mortgage: Which Should You Choose in 2026?",
-    category: "Financial Guides",
+    category: "Mortgage Payments",
     readTime: "12 min read",
     excerpt: "Compare fixed and adjustable-rate mortgage scenarios, including payment risk, break-even questions, and example costs for a $350,000 loan.",
     slug: "fixed-vs-variable-mortgage",
@@ -2703,7 +2703,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "The Impact of Extra Mortgage Payments: What the Math Actually Shows",
-    category: "Debt Management",
+    category: "Refinancing & Payoff",
     readTime: "9 min read",
     excerpt: "What happens when you make extra mortgage payments? See the exact impact on your loan term, total interest, and monthly payment: with real numbers for every extra payment amount from $50 to $1,000 per month.",
     slug: "extra-payments-impact",
@@ -2857,7 +2857,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How to Use a Refinance Calculator: A Step-by-Step Guide",
-    category: "Refinance",
+    category: "Refinancing & Payoff",
     readTime: "9 min read",
     excerpt: "Learn how to use a refinance calculator to find your break-even point, calculate monthly savings, and decide whether refinancing your mortgage makes financial sense in 2026: with real examples.",
     slug: "refinance-calculator-guide",
@@ -3009,7 +3009,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "Home Purchase Budget: Everything You Need to Save Before You Buy",
-    category: "Home Buying",
+    category: "Affordability & Home Buying",
     readTime: "9 min read",
     excerpt: "Planning to buy a home in 2026? Here is exactly how much you need to save: down payment, closing costs, reserves, moving costs, and the hidden expenses most buyers forget until it is too late.",
     slug: "home-purchase-budgeting",
@@ -3212,7 +3212,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "7 Mortgage Calculator Mistakes That Lead to Budget Surprises",
-    category: "Financial Planning",
+    category: "Planning & Decisions",
     readTime: "9 min read",
     excerpt: "Are you using a mortgage calculator correctly? Discover the 7 most common mistakes people make: from ignoring taxes and insurance to using the wrong rate.",
     slug: "calculator-mistakes",
@@ -3310,7 +3310,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How Interest Rates Affect Your Mortgage Payment: The Full Picture",
-    category: "Guide",
+    category: "Mortgage Payments",
     readTime: "8 min read",
     excerpt: "See exactly how a 1% change in interest rates affects your mortgage payment, total interest paid, and buying power: with real examples for loan amounts from $150k to $600k.",
     slug: "interest-rate-impact",
@@ -3421,7 +3421,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How to Compare Loan Offers: What to Look At Beyond the Rate",
-    category: "Guide",
+    category: "Loans & Debt",
     readTime: "8 min read",
     excerpt: "Comparing loan offers? Don't just look at the monthly payment. Learn the 6 numbers that actually matter (APR, total interest, fees, term, prepayment penalties, and break-even point) with real side-by-side examples.",
     slug: "compare-loan-offers",
@@ -3520,7 +3520,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How to Reduce Your Mortgage Payment: 8 Strategies That Work",
-    category: "Refinance",
+    category: "Refinancing & Payoff",
     readTime: "9 min read",
     excerpt: "Struggling with your mortgage payment? Here are 8 proven ways to reduce it in 2026 (refinancing, PMI removal, loan modification, tax appeals, and more) with real savings examples for each.",
     slug: "reduce-mortgage-payment",
@@ -3580,7 +3580,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How to Pay Off Your Mortgage Early: Strategies That Actually Work",
-    category: "Guide",
+    category: "Refinancing & Payoff",
     readTime: "8 min read",
     excerpt: "Learn the most effective strategies to pay off your mortgage early in 2026: extra payments, bi-weekly schedules, refinancing, and the exact math behind how much each method saves.",
     slug: "early-mortgage-payoff",
@@ -3665,7 +3665,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How to Use a Loan Calculator: A Complete Guide",
-    category: "Financial Guides",
+    category: "Loans & Debt",
     readTime: "12 min read",
     excerpt: "Learn how to use a loan calculator to estimate monthly payments, compare loan offers, and understand the true cost of borrowing: with real examples for personal loans, auto loans, and mortgages.",
     slug: "loan-calculator-explained",
@@ -3844,7 +3844,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "Escrow Accounts Explained: What They Are and How They Work",
-    category: "Mortgage Guides",
+    category: "Mortgage Payments",
     readTime: "9 min read",
     excerpt: "What is an escrow account on a mortgage? Learn how escrow works, what goes into it, why your payment changes each year, and how to manage your escrow account effectively.",
     slug: "escrow-accounts-explained",
@@ -4068,7 +4068,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "VA Loans in 2026: The Complete Guide for Veterans and Active Military",
-    category: "Home Loans",
+    category: "Affordability & Home Buying",
     readTime: "8 min read",
     excerpt: "An overview of VA loan benefits, eligibility questions, funding-fee assumptions, and the application process, with links to official guidance.",
     slug: "va-loans-guide",
@@ -4157,7 +4157,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "Closing Costs Explained: What You Will Pay and When in 2026",
-    category: "Home Buying",
+    category: "Affordability & Home Buying",
     readTime: "9 min read",
     excerpt: "What are closing costs when buying a home? Review common fee categories, editable planning examples for a $300k–$500k home, and the written documents to compare.",
     slug: "closing-costs-breakdown",
@@ -4331,7 +4331,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "The 28/36 Rule Explained: How to Know If You Can Afford a Home",
-    category: "Affordability",
+    category: "Affordability & Home Buying",
     readTime: "9 min read",
     excerpt: "What is the 28/36 rule? Use 28% housing-cost and 36% total-debt ratios as editable planning assumptions, with worked income examples from $40k to $200k.",
     slug: "28-36-rule-explained",
@@ -4652,7 +4652,7 @@ const rawArticles: Omit<Article, "author">[] = [
   },
   {
     title: "How Much Can I Borrow? Mortgage Affordability Calculator (2026)",
-    category: "Home Buying",
+    category: "Affordability & Home Buying",
     readTime: "10 min read",
     excerpt: "Determining 'how much can I borrow' is the first step in home buying. We explain the 28/36 rule, income requirements for 400k mortgages, and provide an interactive borrowing power calculator.",
     slug: "how-much-can-i-borrow",
