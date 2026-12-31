@@ -7,7 +7,6 @@ import {
   Wallet, 
   Briefcase, 
   PieChart, 
-  Gem,
   BookOpen
 } from "lucide-react";
 
