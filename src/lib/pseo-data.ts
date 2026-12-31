@@ -103,8 +103,8 @@ const basePseoData: PSEOParams[] = [
     term: 30,
     currency: 'USD',
     showPrefilledCalculator: true,
-    customTitle: '$300,000 Mortgage at 6%: Payment and First-Month Interest',
-    customDescription: 'A $300,000 mortgage principal at a 6% example annual rate over 30 years: estimated payment, first-month interest, total cost, and an editable calculator.',
+    customTitle: '$300,000 Mortgage at 6%: $1,798.65/Month (30 Years) | TryFinCalc',
+    customDescription: 'A $300,000 mortgage at 6% over 30 years costs $1,798.65 a month in principal and interest, $347,514.57 in total interest. See the amortization breakdown and test other rates and terms.',
     customH1: '$300,000 Mortgage at 6%: Payment and Amortization',
     customIntro: 'This U.S.-dollar mathematical scenario starts with a $300,000 home price and no down payment, so the loan principal is also $300,000. It applies a selected 6% nominal annual interest rate over 30 years. Property tax, insurance, mortgage insurance, association dues, maintenance, closing costs, and lender fees are excluded from the headline payment.',
     scenarioQuestion: 'Why isn’t 6% charged on the original $300,000 every year?',
@@ -155,8 +155,8 @@ const basePseoData: PSEOParams[] = [
     currency: 'USD',
     showPrefilledCalculator: true,
     substantiveModified: '2026-09-21',
-    customTitle: '$400,000 Mortgage at 6.5%: Monthly Payment and Interest',
-    customDescription: `A $400,000 mortgage at a 6.5% example rate costs ${loanValue(400000, 6.5, 30, 'monthly')} per month in principal and interest. See total interest, assumptions, and rate sensitivity.`,
+    customTitle: '$400,000 Mortgage at 6.5%: $2,528.27/Month (30 Years) | TryFinCalc',
+    customDescription: 'A $400,000 mortgage at 6.5% over 30 years costs $2,528.27 a month in principal and interest, $510,177.95 in total interest. See the amortization breakdown and test other rates and terms.',
     customH1: '$400,000 Mortgage Payment at 6.5%',
     customIntro: `A $400,000 fixed-rate mortgage at a 6.5% example annual interest rate over 30 years has an estimated principal-and-interest payment of <strong>${loanValue(400000, 6.5, 30, 'monthly')}</strong> per month. Total interest is <strong>${loanValue(400000, 6.5, 30, 'totalInterest')}</strong> if the loan runs for the full term. The rate is an editable scenario input, not a statement about available mortgage rates.`,
     customContent: `
@@ -3661,8 +3661,8 @@ const affordability90kSensitivity: AffordabilityTableRow[] = [
 const phase4bOverrides: Record<string, Partial<PSEOParams>> = {
   '350k-mortgage-monthly-payment-6-5-percent': {
     showPrefilledCalculator: true,
-    customTitle: '$350,000 Mortgage at 6.5%: Term and Rate Trade-Offs',
-    customDescription: 'A $350,000 mortgage principal at a 6.5% selected annual rate: estimated payment, term and rate comparisons, assumptions, and an editable calculator.',
+    customTitle: '$350,000 Mortgage at 6.5%: $2,212.24/Month (30 Years) | TryFinCalc',
+    customDescription: 'A $350,000 mortgage at 6.5% over 30 years costs $2,212.24 a month in principal and interest, $446,405.71 in total interest. See the amortization breakdown and test other rates and terms.',
     customH1: '$350,000 Mortgage at 6.5%: Term or Rate?',
     customIntro: 'This mathematical scenario starts with a $350,000 home price and no down payment, so the loan principal is $350,000. It uses a selected 6.5% nominal annual rate and 30-year term. The headline includes principal and interest only.',
     scenarioQuestion: 'Would a shorter term or a different rate change this $350,000 mortgage more?',

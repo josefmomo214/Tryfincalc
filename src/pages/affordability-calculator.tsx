@@ -76,8 +76,8 @@ export default function AffordabilityCalculator() {
   return (
     <MainLayout>
       <SEOHandler 
-        title="Home Affordability Calculator: How Much House? | TryFinCalc"
-        description="Estimate a home price range and loan amount from your monthly income, debts, down payment, interest rate and loan term."
+        title="How Much House Can I Afford? Calculator by Income | TryFinCalc"
+        description="On a $90,000 income with $50,000 down at 6.5% over 30 years, the 28/36 budget ceiling is about $382,243 before tax and insurance. Enter your income, debts and rate to see your own ceiling."
         canonicalUrl="https://tryfincalc.com/affordability-calculator"
         structuredData={affordabilitySchema}
       />
