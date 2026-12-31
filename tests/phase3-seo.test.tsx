@@ -257,7 +257,7 @@ test('monthly-payment and total-interest tools publish application schema', () =
 });
 
 test('visible article author and Article schema identify the same person without invented dates', () => {
-  const article = articles.find((item) => item.slug === 'mortgage-payment-guide');
+  const article = articles.find((item) => item.slug === 'when-to-refinance');
   assert.ok(article);
   const page = (
     <RouterContext.Provider value={{ ...router, pathname: '/blog/[slug]', asPath: `/blog/${article.slug}` }}>

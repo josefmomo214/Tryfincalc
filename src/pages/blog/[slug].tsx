@@ -16,6 +16,12 @@ interface BlogPostProps {
   recentArticles: Article[];
 }
 
+function formatDate(dateStr: string) {
+  const [year, month, day] = dateStr.split('-').map(Number);
+  const date = new Date(Date.UTC(year, month - 1, day));
+  return date.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+}
+
 export default function BlogPost({ article, recentArticles }: BlogPostProps) {
   if (!article) {
     return (
@@ -36,6 +42,8 @@ export default function BlogPost({ article, recentArticles }: BlogPostProps) {
       "headline": article.title,
       "description": article.excerpt,
       "image": "https://tryfincalc.com/og-image.png",
+      ...(article.datePublished && { "datePublished": article.datePublished }),
+      ...(article.dateModified && { "dateModified": article.dateModified }),
       "author": {
         "@type": "Person",
         "name": article.author?.name || "Youssef Aaouam",
@@ -114,7 +122,7 @@ export default function BlogPost({ article, recentArticles }: BlogPostProps) {
               <span>{article.readTime}</span>
             </div>
             {article.author?.name && (
-              <div className="flex items-center gap-2 text-sm text-on-surface-variant font-medium mb-4 not-prose">
+              <div className="flex flex-wrap items-center gap-2 text-sm text-on-surface-variant font-medium mb-4 not-prose">
                 <span>
                   By{" "}
                   <Link href={article.author.href} className="font-semibold text-on-surface-variant hover:text-primary hover:underline">
@@ -131,6 +139,12 @@ export default function BlogPost({ article, recentArticles }: BlogPostProps) {
                   >
                     <Linkedin className="w-4 h-4" />
                   </a>
+                )}
+                {article.dateModified && (
+                  <>
+                    <span>•</span>
+                    <span>Updated {formatDate(article.dateModified)}</span>
+                  </>
                 )}
               </div>
             )}
